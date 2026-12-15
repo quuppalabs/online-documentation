@@ -29,6 +29,23 @@
    <appContext helpID="retail" path="reference_projects/topics/retail.html"/>
    <appContext helpID="industrial_reference_project"
                path="reference_projects/topics/industrial_reference_project.html"/>
+   <appContext helpID="quuppa_rtls" path="megamap/topics/Quuppa_RTLS.html"/>
+   <appContext helpID="quuppa_for_enterprise_user_guide"
+               path="quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html"/>
+   <appContext helpID="set_up_and_deploy_quuppa_enterprise"
+               path="quuppa_enterprise/topics/set_up_and_deploy_quuppa_enterprise.html"/>
+   <appContext helpID="install_and_power_the_locators"
+               path="quuppa_enterprise/topics/install_and_power_the_locators.html"/>
+   <appContext helpID="deploy_locators_in_quuppa_site_planner"
+               path="quuppa_enterprise/topics/deploy_locators_in_quuppa_site_planner.html"/>
+   <appContext helpID="configure_the_tags"
+               path="quuppa_enterprise/topics/configure_the_tags.html"/>
+   <appContext helpID="finalise_the_deployment"
+               path="quuppa_enterprise/topics/finalise_the_deployment.html"/>
+   <appContext helpID="monitor_and_manage_the_system"
+               path="quuppa_enterprise/topics/monitor_and_manage_the_system.html"/>
+   <appContext helpID="integrate_with_other_systems"
+               path="quuppa_enterprise/topics/integrate_with_other_systems.html"/>
    <appContext helpID="quuppa_development_kit_quick_start_guide"
                path="megamap/topics/Software.html"/>
    <appContext helpID="compatibility" path="megamap/topics/compatibility.html"/>

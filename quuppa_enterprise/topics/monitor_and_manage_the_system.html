@@ -1,0 +1,392 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-whc_version="28.0">
+    <head><link rel="shortcut icon" href="../../favicon.ico?buildId=20261215133326"/><link rel="icon" href="../../favicon.ico?buildId=20261215133326"/><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="description" content="Use Quuppa Site Manager (QSM) to monitor connected Enterprise QPEs and manage Quuppa systems remotely. From the Workspaces page, open a Site and use the Engine tab to access information and management ..."/><meta name="generator" content="DITA-OT"/><meta name="DC.type" content="topic"/><meta name="DC.relation" content="../../quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html"/><meta name="DC.relation" content="../../quuppa_enterprise/topics/finalise_the_deployment.html"/><meta name="DC.relation" content="../../quuppa_enterprise/topics/integrate_with_other_systems.html"/><meta name="DC.creator" content="Quuppa"/><meta name="rights" content="© 2026 Quuppa Oy"/><meta name="DC.date.created" content="01.06.2020"/><meta name="DC.date.modified" content="2026-07-01"/><meta name="DC.format" content="HTML5"/><meta name="DC.identifier" content="monitor_and_manage_the_system"/><title>Monitor and manage the system</title><!--  Generated with Oxygen version 28.0, build number 2026013010.  --><meta name="wh-path2root" content="../../"/><meta name="wh-toc-id" content="monitor_and_manage_the_system-d3477e565"/><meta name="wh-source-relpath" content="quuppa_enterprise/topics/monitor_and_manage_the_system.dita"/><meta name="wh-out-relpath" content="quuppa_enterprise/topics/monitor_and_manage_the_system.html"/>
+    <link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/app/bootstrap.css?buildId=2026013010"/>
+    <link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/app/jquery-ui.css?buildId=2026013010"/>
+        
+    <link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/app/topic.css?buildId=2026013010"/>
+<link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/oxygen-theme.css?buildId=20261215133326"/><link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/oxygen.css?buildId=20261215133326"/><link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/notes.css?buildId=20261215133326"/><link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/quuppa.css?buildId=20261215133326"/>
+    <script src="../../oxygen-webhelp/app/options/properties.js?buildId=20261215133326"></script>
+    <script src="../../oxygen-webhelp/app/themes.js?buildId=20261215133326"></script>
+    <script src="../../oxygen-webhelp/app/localization/strings.js?buildId=2026013010"></script>
+    <script src="../../oxygen-webhelp/app/search/index/keywords.js?buildId=20261215133326"></script>
+    
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery-ui.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery-bootpag.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery-highlight.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/popperjs-core.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/bootstrap.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/dompurify.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/image-map.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/maphilight.js?buildId=2026013010"></script>
+
+    <script defer="defer" src="../../oxygen-webhelp/app/topic.js?buildId=2026013010"></script>
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-L77KR66W6P"></script>
+    <script><!--
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-L77KR66W6P');
+    
+--></script>    
+
+</head>
+
+    <body id="monitor_and_manage_the_system" class="wh_topic_page frmBody">
+        <a class="visually-hidden-focusable" id="wh_jump_to_content" href="#wh_topic_body">
+            Jump to main content
+        </a>
+        
+        
+        
+        
+        <header class="navbar navbar-default wh_header">
+    <div class="container-fluid navbar-expand-md">
+        <div class="wh_header_flex_container navbar-nav navbar-dark">
+            <div class="wh_logo_and_publication_title_container">
+                <div class="wh_logo_and_publication_title">
+                    
+                    <a href="https://quuppa.com/" class=" wh_logo d-none d-sm-block "><img src="https://www.quuppa.com/documentation/oxygen-webhelp/template/resources/images/QUUPPA_1row_black_LOW_small.png?buildId=20261215133326" alt="Product Documentation"/></a>
+                    <div class=" wh_publication_title "><a href="../../index.html"><span class="title">Product Documentation</span></a></div>
+                    
+                </div>
+                
+                
+            </div>
+
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+                
+                
+                
+                
+                
+            </div>
+        </div>
+    </div>
+</header>
+        
+        
+         
+        
+        <div class=" wh_search_input navbar-form wh_topic_page_search search " role="form">
+            
+            
+            
+            <form id="searchForm" method="get" role="search" action="../../search.html"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" aria-label="Search query" required="required"/><button type="submit" class="wh_search_button" aria-label="Search"><span class="search_input_text">Search</span></button></div></form>
+            
+            
+            
+        </div>
+        
+        <div class="container-fluid navbar-expand-md" id="wh_topic_container">
+            <div class="row">
+
+                <nav class="wh_tools d-print-none" aria-label="Tools">
+                    
+                    <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol class="d-print-none"><li><span class="home"><a href="../../index.html"><span>Home</span></a></span></li><li><div class="topicref" data-id="quuppa_rtls"><div class="title"><a href="../../megamap/topics/Quuppa_RTLS.html">Quuppa RTLS</a></div></div></li><li><div class="topicref" data-id="quuppa_for_enterprise_user_guide"><div class="title"><a href="../../quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html">Quuppa for Enterprise User Guide</a></div></div></li><li class="active"><div class="topicref" data-id="monitor_and_manage_the_system"><div class="title"><a href="../../quuppa_enterprise/topics/monitor_and_manage_the_system.html">Monitor and manage the system</a></div></div></li></ol></div>
+                    
+                    
+                    
+                    <div class="wh_right_tools">
+                        <button class="wh_hide_highlight" aria-label="Toggle search highlights" title="Toggle search highlights"></button>
+                        <button class="webhelp_full_width_link" data-next-state="expanded" aria-label="Maximize to full width" title="Maximize to full width"></button>
+                        <button class="webhelp_expand_collapse_sections" data-next-state="collapsed" aria-label="Collapse sections" title="Collapse sections"></button>
+                        <div class=" wh_navigation_links "><span id="topic_navigation_links" class="navheader">
+  
+<span class="navprev"><a class="- topic/link link" href="../../quuppa_enterprise/topics/finalise_the_deployment.html" title="Finalise the deployment" aria-label="Previous topic: Finalise the deployment" rel="prev"></a></span>  
+<span class="navnext"><a class="- topic/link link" href="../../quuppa_enterprise/topics/integrate_with_other_systems.html" title="Integrate with other systems" aria-label="Next topic: Integrate with other systems" rel="next"></a></span>  </span></div>
+                        
+                        
+                        
+                        <div class=" wh_print_link print d-none d-md-inline-block "><button onClick="window.print()" title="Print this page" aria-label="Print this page"></button></div>
+                        
+                        
+                        <button type="button" id="wh_toc_button" class="custom-toggler navbar-toggler collapsed wh_toggle_button navbar-light" aria-expanded="false" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                    
+                </nav>
+            </div>
+            
+            
+            
+            
+            <div class="wh_content_area">
+                <div class="row">
+                    
+                        <nav class="col-xxl-3 col-lg-3 col-md-3 col-sm-12 d-md-block d-none d-print-none" id="wh_publication_toc" aria-label="Table of Contents Container">
+                            <div id="wh_publication_toc_content">
+	                            <button id="wh_close_publication_toc_button" class="close-toc-button d-none" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc" aria-expanded="true">
+		                            <span class="close-toc-icon-container">
+		                                <span class="close-toc-icon"></span>     
+		                            </span>
+		                        </button>
+		                        
+                            	<div class=" wh_publication_toc " data-tooltip-position="right"><span class="expand-button-action-labels"><span id="button-expand-action" role="button" aria-label="Expand"></span><span id="button-collapse-action" role="button" aria-label="Collapse"></span><span id="button-pending-action" role="button" aria-label="Pending"></span></span><ul role="tree" aria-label="Table of Contents"><li role="treeitem" aria-expanded="false"><div data-tocid="megamap_introduction-d3477e34" class="topicref" data-id="megamap_introduction" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action megamap_introduction-d3477e34-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/documentation_introduction.html" id="megamap_introduction-d3477e34-link">Introduction</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="quuppa_development_kit_quick_start_guide-d3477e81" class="topicref" data-id="quuppa_development_kit_quick_start_guide" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action quuppa_development_kit_quick_start_guide-d3477e81-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Devkit.html" id="quuppa_development_kit_quick_start_guide-d3477e81-link">Getting Started</a></div></div></li><li role="treeitem" aria-expanded="true"><div data-tocid="quuppa_rtls-d3477e404" class="topicref" data-id="quuppa_rtls" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action quuppa_rtls-d3477e404-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Quuppa_RTLS.html" id="quuppa_rtls-d3477e404-link">Quuppa RTLS</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem" aria-expanded="true"><div data-tocid="quuppa_for_enterprise_user_guide-d3477e427" class="topicref" data-id="quuppa_for_enterprise_user_guide" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action quuppa_for_enterprise_user_guide-d3477e427-link" class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html" id="quuppa_for_enterprise_user_guide-d3477e427-link">Quuppa for Enterprise User Guide</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem"><div data-tocid="set_up_and_deploy_quuppa_enterprise-d3477e450" class="topicref" data-id="set_up_and_deploy_quuppa_enterprise" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/set_up_and_deploy_quuppa_enterprise.html" id="set_up_and_deploy_quuppa_enterprise-d3477e450-link">Set up and deploy Quuppa Enterprise</a></div></div></li><li role="treeitem"><div data-tocid="install_and_power_the_locators-d3477e473" class="topicref" data-id="install_and_power_the_locators" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/install_and_power_the_locators.html" id="install_and_power_the_locators-d3477e473-link">Install and power the Locators</a></div></div></li><li role="treeitem"><div data-tocid="deploy_locators_in_quuppa_site_planner-d3477e496" class="topicref" data-id="deploy_locators_in_quuppa_site_planner" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/deploy_locators_in_quuppa_site_planner.html" id="deploy_locators_in_quuppa_site_planner-d3477e496-link">Deploy Locators in Quuppa Site Planner</a></div></div></li><li role="treeitem"><div data-tocid="configure_the_tags-d3477e519" class="topicref" data-id="configure_the_tags" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/configure_the_tags.html" id="configure_the_tags-d3477e519-link">Configure the tags</a></div></div></li><li role="treeitem"><div data-tocid="finalise_the_deployment-d3477e542" class="topicref" data-id="finalise_the_deployment" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/finalise_the_deployment.html" id="finalise_the_deployment-d3477e542-link">Finalise the deployment</a></div></div></li><li role="treeitem" class="active"><div data-tocid="monitor_and_manage_the_system-d3477e565" class="topicref" data-id="monitor_and_manage_the_system" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/monitor_and_manage_the_system.html" id="monitor_and_manage_the_system-d3477e565-link">Monitor and manage the system</a></div></div></li><li role="treeitem"><div data-tocid="integrate_with_other_systems-d3477e588" class="topicref" data-id="integrate_with_other_systems" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/integrate_with_other_systems.html" id="integrate_with_other_systems-d3477e588-link">Integrate with other systems</a></div></div></li></ul></li></ul></li><li role="treeitem" aria-expanded="false"><div data-tocid="quuppa_development_kit_quick_start_guide-d3477e613" class="topicref" data-id="quuppa_development_kit_quick_start_guide" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action quuppa_development_kit_quick_start_guide-d3477e613-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Software.html" id="quuppa_development_kit_quick_start_guide-d3477e613-link">Software</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="quuppa_development_kit_quick_start_guide-d3477e5159" class="topicref" data-id="quuppa_development_kit_quick_start_guide" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action quuppa_development_kit_quick_start_guide-d3477e5159-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Hardware.html" id="quuppa_development_kit_quick_start_guide-d3477e5159-link">Hardware</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="installation_resources-d3477e7652" class="topicref" data-id="installation_resources" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action installation_resources-d3477e7652-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/installation_resources.html" id="installation_resources-d3477e7652-link">Installation Resources</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="whitepapers-d3477e7860" class="topicref" data-id="whitepapers" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action whitepapers-d3477e7860-link" class="wh-expand-btn"></span><div class="title"><a href="../../resources/topics/resources.html" id="whitepapers-d3477e7860-link">Other Resources</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="Translations-d3477e8322" class="topicref" data-id="Translations" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action Translations-d3477e8322-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Translations.html" id="Translations-d3477e8322-link">Translations</a></div></div></li></ul></div>
+		                        
+                            </div>
+                        </nav>
+                    
+                    
+                    <div class="col-xxl-7 col-lg-7 col-md-9 col-sm-12" id="wh_topic_body">
+                        
+                        <div class=" wh_topic_content body "><main role="main"><article class="- topic/topic topic" role="article" aria-labelledby="ariaid-title1">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title1">Monitor and manage the system</h1>
+    <div class="- topic/body body">
+        <p class="- topic/p p">Use <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong> to monitor connected Enterprise QPEs and manage
+            Quuppa systems remotely. From the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, open a Site and
+            use the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Engine</span> tab to access information and management functions
+            for the Enterprise QPE connected to that Site.</p>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__view_workspaces_and_sites" data-ofbid="monitor_and_manage_the_system__view_workspaces_and_sites"><h2 class="- topic/title title sectiontitle">1 View Workspaces and Sites</h2>
+            
+            <p class="- topic/p p">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page is the default landing view in QSM. It shows the Workspace(s) available to your account and the Sites in each Workspace.</p>
+            <p class="- topic/p p">Click a Workspace name to access the Workspace-level <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Sites</span> and <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engines</span> tabs.</p>
+            <p class="- topic/p p">Click a Site to access information and functions for that Site. Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engine</span> tab to access the Enterprise QPE connected to the Site.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__view_enterprise_qpes" data-ofbid="monitor_and_manage_the_system__view_enterprise_qpes"><h2 class="- topic/title title sectiontitle">2 View Enterprise QPEs</h2>
+            
+            <p class="- topic/p p">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Workspace name and open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engines</span> tab. The <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engines</span> tab lists the Enterprise QPEs in the Workspace and shows their current status.</p>
+            <p class="- topic/p p">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Engines</span> table includes the following information:</p>
+            <ul class="- topic/ul ul">
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">QPE name</strong>: The name of the Enterprise QPE.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">Location</strong>: Information about its physical location.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">Workspace</strong>: The Workspace associated with the Enterprise QPE.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">Version</strong>: The QPE software version.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">Status</strong>: A coloured indicator of the current system status: <ul class="- topic/ul ul">
+                        <li class="- topic/li li">green: healthy</li>
+                        <li class="- topic/li li">yellow: updating</li>
+                        <li class="- topic/li li">red: action required</li>
+                </ul>
+                </li>
+            </ul>
+            <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">To view an individual Enterprise QPE:</strong></p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Workspace name.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engines</span> tab.</li>
+            </ol>
+            <p class="- topic/p p">The <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engines</span> tab provides access to information and management
+                functions for the Enterprise QPE connected to the Site.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__monitor_system_health" data-ofbid="monitor_and_manage_the_system__monitor_system_health"><h2 class="- topic/title title sectiontitle">3 Monitor system health</h2>
+            
+            <p class="- topic/p p">Use the detailed Enterprise QPE views in <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong> to monitor
+                system status and investigate individual Locator or tag issues.</p>
+            <p class="- topic/p p">The <span class="+ topic/ph ui-d/uicontrol ph uicontrol">System</span> tab provides an overview of software and hardware status. For more detailed information, use the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Locators</span>, <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Tags</span> and <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Map</span> views.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__check_system_health" data-ofbid="monitor_and_manage_the_system__check_system_health"><h2 class="- topic/title title sectiontitle">3.1 Check system health</h2>
+            
+            <p class="- topic/p p">Use the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">System</span> view to check the current QPE mode and hardware status of an Enterprise QPE.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click a Site that contains the Enterprise QPE.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engine</span> tab.</li>
+                <li class="- topic/li li">On the right, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">System</span> to open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">System</span> view.</li>
+            </ol>
+            <p class="- topic/p p">The <strong class="+ topic/ph hi-d/b ph b">QPE version</strong> appears below the Enterprise QPE name. The
+                <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Mode</span> section shows the current QPE mode.</p>
+            <p class="- topic/p p">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Hardware</span> section includes information such as:</p>
+            <ul class="- topic/ul ul">
+                <li class="- topic/li li">number of Locators online</li>
+                <li class="- topic/li li">Locator uptime and operation mode</li>
+                <li class="- topic/li li">number of tags online</li>
+                <li class="- topic/li li">platform status</li>
+                <li class="- topic/li li">platform data rates</li>
+                <li class="- topic/li li">QPE and network loss rates</li>
+                <li class="- topic/li li">network interference status</li>
+                <li class="- topic/li li">system clock and time synchronisation information</li>
+            </ul>
+            <p class="- topic/p p">For detailed descriptions of the hardware status indicators, see <a class="- topic/xref xref" href="../../QPE/topics/QPE_hardware.html"><strong class="+ topic/ph hi-d/b ph b">Hardware</strong></a> in the
+                <strong class="+ topic/ph hi-d/b ph b">Quuppa Positioning Engine User Manual</strong>.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__view_locator_status" data-ofbid="monitor_and_manage_the_system__view_locator_status"><h2 class="- topic/title title sectiontitle">3.2 View Locator status</h2>
+            
+            <p class="- topic/p p">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Locators</span> view provides detailed status information for individual Locators. Use it when the system-health overview indicates a Locator issue or when you need to check the status of a specific Locator.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">Open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Locators</span> view for the Enterprise QPE.</li>
+                <li class="- topic/li li">Use the filtering options to locate the required Locator.</li>
+                <li class="- topic/li li">Check the available status information, such as the Locator connection status.</li>
+            </ol>
+            <div class="- topic/note note note note_note" id="monitor_and_manage_the_system__note_wjx_5mg_nlc" data-ofbid="monitor_and_manage_the_system__note_wjx_5mg_nlc"><span class="note__title">Note:</span> <div class="note__body">You can also open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Locators</span> view by
+                clicking <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Locator Details</span> in the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Locators
+                    Online</span> section of the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">System</span> tab.</div></div>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__view_tag_status" data-ofbid="monitor_and_manage_the_system__view_tag_status"><h2 class="- topic/title title sectiontitle">3.3 View tag status</h2>
+            
+            <p class="- topic/p p">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Tags</span> view provides detailed information about individual tags, including their current positioning information.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">Open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Tags</span> view for the Enterprise QPE.</li>
+                <li class="- topic/li li">Use the search or filtering options to find the required tag.</li>
+                <li class="- topic/li li">Check the available information, such as the position estimate, location type and coordinate system.</li>
+            </ol>
+            <div class="- topic/note note note note_note" id="monitor_and_manage_the_system__note_owv_ymg_nlc" data-ofbid="monitor_and_manage_the_system__note_owv_ymg_nlc"><span class="note__title">Note:</span> <div class="note__body">You can also open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Tags</span> view by
+                clicking <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Tag Details</span> in the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Tags
+                    Online</span> section of the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">System</span> tab.</div></div>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__view_the_real_time_map" data-ofbid="monitor_and_manage_the_system__view_the_real_time_map"><h2 class="- topic/title title sectiontitle">3.4 View the real-time map</h2>
+            
+            <p class="- topic/p p">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Map</span> view shows tag positions and movement in real time. You can select the coordinate system, switch between 2D and 3D views, and select a tag to view its available information.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__manage_an_enterprise_qpe" data-ofbid="monitor_and_manage_the_system__manage_an_enterprise_qpe"><h2 class="- topic/title title sectiontitle">4 Manage an Enterprise QPE</h2>
+            
+            <p class="- topic/p p">Use <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong> to update Enterprise QPE information and
+                configuration settings.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__edit_enterprise_qpe_metadata" data-ofbid="monitor_and_manage_the_system__edit_enterprise_qpe_metadata"><h2 class="- topic/title title sectiontitle">4.1 Edit Enterprise QPE metadata</h2>
+            
+            <p class="- topic/p p">You can update the name, location and notes entered when the Enterprise QPE was registered.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Site that contains the Enterprise QPE.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engine</span> tab.</li>
+                <li class="- topic/li li">On the right, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Configuration</span> to open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Configuration</span> view.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Edit metadata</span>.</li>
+                <li class="- topic/li li">In the panel that opens, edit the information as needed.</li>
+            </ol>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__manage_jvm_startup_parameters" data-ofbid="monitor_and_manage_the_system__manage_jvm_startup_parameters"><h2 class="- topic/title title sectiontitle">4.2 Manage Java Virtual Machine startup parameters</h2>
+            
+            <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">Java Virtual Machine (JVM) startup parameters</strong> define settings that the
+                Enterprise QPE uses when it starts. In <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong>, you can add
+                or delete defined startup parameters and view the parameters used by the currently
+                running process.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Site that contains the Enterprise QPE.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engine</span> tab.</li>
+                <li class="- topic/li li">On the right, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Configuration</span> to open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Configuration</span> view.</li>
+                <li class="- topic/li li">In the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Options</span> section, under <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Startup options</span>, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Open options</span>.</li>
+                <li class="- topic/li li">Check the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Defined parameters</span> and <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Current startup parameters</span> lists.</li>
+            </ol>
+            
+            <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">4.2.1 <em class="+ topic/ph hi-d/i ph i">Add a startup parameter</em></strong></p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">Under <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Defined parameters</span>, enter the parameter in the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">New parameter</span> field.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Add</span>.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Restart this Engine</span> to apply the change.</li>
+            </ol>
+            
+            <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">4.2.2 <em class="+ topic/ph hi-d/i ph i">Delete a startup parameter</em></strong></p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">Under <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Defined parameters</span>, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Delete</span> next to the parameter that you want to remove.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Restart this Engine</span> to apply the change.</li>
+            </ol>
+            <div class="- topic/note note note note_note" id="monitor_and_manage_the_system__note_en3_dng_nlc" data-ofbid="monitor_and_manage_the_system__note_en3_dng_nlc"><span class="note__title">Note:</span> <div class="note__body">The <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Current startup parameters</span> list
+                is read-only. It shows the parameters used by the currently running process.
+                Some parameters are automatically set by <code class="+ topic/ph pr-d/codeph ph codeph">QPE-boot</code>.</div></div>
+            
+            <p class="- topic/p p">For information about the available startup parameters, see <a class="- topic/xref xref" href="../../network/topics/startup_parameters.html"><strong class="+ topic/ph hi-d/b ph b">Java Virtual Machine
+                        Startup Parameters</strong></a>.</p>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__revoke_the_qsm_connection" data-ofbid="monitor_and_manage_the_system__revoke_the_qsm_connection"><h2 class="- topic/title title sectiontitle">4.3 Revoke the Quuppa Site Manager connection</h2>
+            
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Workspace name.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engines</span> tab.</li>
+                <li class="- topic/li li">Find the Enterprise QPE that you want to revoke and click its three-dot menu.</li>
+                <li class="- topic/li li">Select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Revoke</span>.</li>
+            </ol>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__update_the_enterprise_qpe" data-ofbid="monitor_and_manage_the_system__update_the_enterprise_qpe"><h2 class="- topic/title title sectiontitle">5 Update the Enterprise QPE</h2>
+            
+            <p class="- topic/p p">Use <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong> to check for and install software updates for
+                the Enterprise QPE. QSM shows the updates available for the release channel selected
+                for the Enterprise QPE.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Site that contains the Enterprise QPE.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Engine</span> tab.</li>
+                <li class="- topic/li li">On the right, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Configuration</span> to open the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Configuration</span> view.</li>
+                <li class="- topic/li li">In the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Engine version</span> section, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">View available versions</span>.</li>
+                <li class="- topic/li li">In the panel that opens, select the release channel from the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Select release channel</span> dropdown menu.</li>
+                <li class="- topic/li li">In the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Available releases</span> table, select the version that you want to install, and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Download release</span>.</li>
+                <li class="- topic/li li">When the download is complete, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Restart for update</span>.</li>
+            </ol>
+        </section>
+        
+        <section class="- topic/section section" id="monitor_and_manage_the_system__view_and_manage_logs" data-ofbid="monitor_and_manage_the_system__view_and_manage_logs"><h2 class="- topic/title title sectiontitle">6 View and manage logs</h2>
+            
+            <p class="- topic/p p">Use <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong> to view, download or delete log files for an
+                Enterprise QPE.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click the Site that contains the Enterprise QPE.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Outputs</span> tab.</li>
+                <li class="- topic/li li">In the log file table, locate the log file that you want to inspect. The table shows the Name, Date, Size and Level of each log file.</li>
+                <li class="- topic/li li">Click the three-dot menu for the log file and select one of the following:
+                    <ul class="- topic/ul ul">
+                        <li class="- topic/li li"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Show log</span> to view the log in the browser.</li>
+                        <li class="- topic/li li"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Download log</span> to save the log file locally.</li>
+                        <li class="- topic/li li"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Delete log</span> to remove the log file.</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+    </div>
+</article></main></div>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                    
+                        <nav role="navigation" id="wh_topic_toc" aria-label="On this page" class="col-xxl-2 col-lg-2 d-none d-lg-block navbar d-print-none"> 
+                            <div id="wh_topic_toc_content">
+              	                <button id="wh_close_topic_toc_button" class="close-toc-button d-none" aria-label="Toggle topic table of content" aria-controls="wh_topic_toc" aria-expanded="true">
+		                            <span class="close-toc-icon-container">
+		                                <span class="close-toc-icon"></span>     
+		                            </span>
+		                        </button>
+		                        
+	                            <div class=" wh_topic_toc "><div class="wh_topic_label">On this page</div><ul><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__view_workspaces_and_sites" data-tocid="monitor_and_manage_the_system__view_workspaces_and_sites">1 View Workspaces and Sites</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__view_enterprise_qpes" data-tocid="monitor_and_manage_the_system__view_enterprise_qpes">2 View Enterprise QPEs</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__monitor_system_health" data-tocid="monitor_and_manage_the_system__monitor_system_health">3 Monitor system health</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__check_system_health" data-tocid="monitor_and_manage_the_system__check_system_health">3.1 Check system health</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__view_locator_status" data-tocid="monitor_and_manage_the_system__view_locator_status">3.2 View Locator status</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__view_tag_status" data-tocid="monitor_and_manage_the_system__view_tag_status">3.3 View tag status</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__view_the_real_time_map" data-tocid="monitor_and_manage_the_system__view_the_real_time_map">3.4 View the real-time map</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__manage_an_enterprise_qpe" data-tocid="monitor_and_manage_the_system__manage_an_enterprise_qpe">4 Manage an Enterprise QPE</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__edit_enterprise_qpe_metadata" data-tocid="monitor_and_manage_the_system__edit_enterprise_qpe_metadata">4.1 Edit Enterprise QPE metadata</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__manage_jvm_startup_parameters" data-tocid="monitor_and_manage_the_system__manage_jvm_startup_parameters">4.2 Manage Java Virtual Machine startup parameters</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__revoke_the_qsm_connection" data-tocid="monitor_and_manage_the_system__revoke_the_qsm_connection">4.3 Revoke the Quuppa Site Manager connection</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__update_the_enterprise_qpe" data-tocid="monitor_and_manage_the_system__update_the_enterprise_qpe">5 Update the Enterprise QPE</a></div></li><li class="section-item"><div class="section-title"><a href="#monitor_and_manage_the_system__view_and_manage_logs" data-tocid="monitor_and_manage_the_system__view_and_manage_logs">6 View and manage logs</a></div></li></ul></div>
+	                        	
+                        	</div>
+                        </nav>
+                    
+                </div>
+            </div>
+            
+            
+            
+        </div> 
+        <footer class="navbar navbar-default wh_footer">
+  <div class=" footer-container mx-auto ">
+    <div class="quuppa-footer">
+    <div style="text-align: center; padding: 0.5em 0;">
+        <div style="color: white; font-size: 0.85em;">
+            © 2020-2026 Quuppa Oy. All Rights Reserved.
+        </div>
+    </div>
+</div>
+  </div><div xmlns="" xmlns:oxyf="http://www.oxygenxml.com/functions" class="generation_time">
+                Generation date: 15.12.2026</div>
+</footer>
+        
+        <button id="go2top" class="d-print-none" title="Go to top">
+            <span class="oxy-icon oxy-icon-up"></span>
+        </button>
+        
+        <div id="modal_img_large" class="modal">
+            <span class="close oxy-icon oxy-icon-remove"></span>
+            <div id="modal_img_container"></div>
+            <div id="caption"></div>
+        </div>
+        
+        
+        
+    </body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-whc_version="28.0">
+    <head><link rel="shortcut icon" href="../../favicon.ico?buildId=20261215133326"/><link rel="icon" href="../../favicon.ico?buildId=20261215133326"/><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="description" content="Quuppa Enterprise provides APIs and output targets for integrating positioning data and system information with external applications. Applications can access the Enterprise QPE API to request data ..."/><meta name="generator" content="DITA-OT"/><meta name="DC.type" content="topic"/><meta name="DC.relation" content="../../quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html"/><meta name="DC.relation" content="../../quuppa_enterprise/topics/monitor_and_manage_the_system.html"/><meta name="DC.relation" content="../../megamap/topics/Software.html"/><meta name="DC.creator" content="Quuppa"/><meta name="rights" content="© 2026 Quuppa Oy"/><meta name="DC.date.created" content="01.06.2020"/><meta name="DC.date.modified" content="2026-07-01"/><meta name="DC.format" content="HTML5"/><meta name="DC.identifier" content="integrate_with_other_systems"/><title>Integrate with other systems</title><!--  Generated with Oxygen version 28.0, build number 2026013010.  --><meta name="wh-path2root" content="../../"/><meta name="wh-toc-id" content="integrate_with_other_systems-d3477e588"/><meta name="wh-source-relpath" content="quuppa_enterprise/topics/integrate_with_other_systems.dita"/><meta name="wh-out-relpath" content="quuppa_enterprise/topics/integrate_with_other_systems.html"/>
+    <link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/app/bootstrap.css?buildId=2026013010"/>
+    <link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/app/jquery-ui.css?buildId=2026013010"/>
+        
+    <link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/app/topic.css?buildId=2026013010"/>
+<link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/oxygen-theme.css?buildId=20261215133326"/><link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/oxygen.css?buildId=20261215133326"/><link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/notes.css?buildId=20261215133326"/><link rel="stylesheet" type="text/css" href="../../oxygen-webhelp/template/quuppa.css?buildId=20261215133326"/>
+    <script src="../../oxygen-webhelp/app/options/properties.js?buildId=20261215133326"></script>
+    <script src="../../oxygen-webhelp/app/themes.js?buildId=20261215133326"></script>
+    <script src="../../oxygen-webhelp/app/localization/strings.js?buildId=2026013010"></script>
+    <script src="../../oxygen-webhelp/app/search/index/keywords.js?buildId=20261215133326"></script>
+    
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery-ui.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery-bootpag.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/jquery-highlight.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/popperjs-core.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/bootstrap.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/dompurify.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/image-map.js?buildId=2026013010"></script>
+    <script defer="defer" src="../../oxygen-webhelp/app/maphilight.js?buildId=2026013010"></script>
+
+    <script defer="defer" src="../../oxygen-webhelp/app/topic.js?buildId=2026013010"></script>
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-L77KR66W6P"></script>
+    <script><!--
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-L77KR66W6P');
+    
+--></script>    
+
+</head>
+
+    <body id="integrate_with_other_systems" class="wh_topic_page frmBody">
+        <a class="visually-hidden-focusable" id="wh_jump_to_content" href="#wh_topic_body">
+            Jump to main content
+        </a>
+        
+        
+        
+        
+        <header class="navbar navbar-default wh_header">
+    <div class="container-fluid navbar-expand-md">
+        <div class="wh_header_flex_container navbar-nav navbar-dark">
+            <div class="wh_logo_and_publication_title_container">
+                <div class="wh_logo_and_publication_title">
+                    
+                    <a href="https://quuppa.com/" class=" wh_logo d-none d-sm-block "><img src="https://www.quuppa.com/documentation/oxygen-webhelp/template/resources/images/QUUPPA_1row_black_LOW_small.png?buildId=20261215133326" alt="Product Documentation"/></a>
+                    <div class=" wh_publication_title "><a href="../../index.html"><span class="title">Product Documentation</span></a></div>
+                    
+                </div>
+                
+                
+            </div>
+
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+                
+                
+                
+                
+                
+            </div>
+        </div>
+    </div>
+</header>
+        
+        
+         
+        
+        <div class=" wh_search_input navbar-form wh_topic_page_search search " role="form">
+            
+            
+            
+            <form id="searchForm" method="get" role="search" action="../../search.html"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" aria-label="Search query" required="required"/><button type="submit" class="wh_search_button" aria-label="Search"><span class="search_input_text">Search</span></button></div></form>
+            
+            
+            
+        </div>
+        
+        <div class="container-fluid navbar-expand-md" id="wh_topic_container">
+            <div class="row">
+
+                <nav class="wh_tools d-print-none" aria-label="Tools">
+                    
+                    <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol class="d-print-none"><li><span class="home"><a href="../../index.html"><span>Home</span></a></span></li><li><div class="topicref" data-id="quuppa_rtls"><div class="title"><a href="../../megamap/topics/Quuppa_RTLS.html">Quuppa RTLS</a></div></div></li><li><div class="topicref" data-id="quuppa_for_enterprise_user_guide"><div class="title"><a href="../../quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html">Quuppa for Enterprise User Guide</a></div></div></li><li class="active"><div class="topicref" data-id="integrate_with_other_systems"><div class="title"><a href="../../quuppa_enterprise/topics/integrate_with_other_systems.html">Integrate with other systems</a></div></div></li></ol></div>
+                    
+                    
+                    
+                    <div class="wh_right_tools">
+                        <button class="wh_hide_highlight" aria-label="Toggle search highlights" title="Toggle search highlights"></button>
+                        <button class="webhelp_full_width_link" data-next-state="expanded" aria-label="Maximize to full width" title="Maximize to full width"></button>
+                        <button class="webhelp_expand_collapse_sections" data-next-state="collapsed" aria-label="Collapse sections" title="Collapse sections"></button>
+                        <div class=" wh_navigation_links "><span id="topic_navigation_links" class="navheader">
+  
+<span class="navprev"><a class="- topic/link link" href="../../quuppa_enterprise/topics/monitor_and_manage_the_system.html" title="Monitor and manage the system" aria-label="Previous topic: Monitor and manage the system" rel="prev"></a></span>  
+<span class="navnext"><a class="- topic/link link" href="../../megamap/topics/Software.html" title="Software" aria-label="Next topic: Software" rel="next"></a></span>  </span></div>
+                        
+                        
+                        
+                        <div class=" wh_print_link print d-none d-md-inline-block "><button onClick="window.print()" title="Print this page" aria-label="Print this page"></button></div>
+                        
+                        
+                        <button type="button" id="wh_toc_button" class="custom-toggler navbar-toggler collapsed wh_toggle_button navbar-light" aria-expanded="false" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                    
+                </nav>
+            </div>
+            
+            
+            
+            
+            <div class="wh_content_area">
+                <div class="row">
+                    
+                        <nav class="col-xxl-3 col-lg-3 col-md-3 col-sm-12 d-md-block d-none d-print-none" id="wh_publication_toc" aria-label="Table of Contents Container">
+                            <div id="wh_publication_toc_content">
+	                            <button id="wh_close_publication_toc_button" class="close-toc-button d-none" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc" aria-expanded="true">
+		                            <span class="close-toc-icon-container">
+		                                <span class="close-toc-icon"></span>     
+		                            </span>
+		                        </button>
+		                        
+                            	<div class=" wh_publication_toc " data-tooltip-position="right"><span class="expand-button-action-labels"><span id="button-expand-action" role="button" aria-label="Expand"></span><span id="button-collapse-action" role="button" aria-label="Collapse"></span><span id="button-pending-action" role="button" aria-label="Pending"></span></span><ul role="tree" aria-label="Table of Contents"><li role="treeitem" aria-expanded="false"><div data-tocid="megamap_introduction-d3477e34" class="topicref" data-id="megamap_introduction" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action megamap_introduction-d3477e34-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/documentation_introduction.html" id="megamap_introduction-d3477e34-link">Introduction</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="quuppa_development_kit_quick_start_guide-d3477e81" class="topicref" data-id="quuppa_development_kit_quick_start_guide" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action quuppa_development_kit_quick_start_guide-d3477e81-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Devkit.html" id="quuppa_development_kit_quick_start_guide-d3477e81-link">Getting Started</a></div></div></li><li role="treeitem" aria-expanded="true"><div data-tocid="quuppa_rtls-d3477e404" class="topicref" data-id="quuppa_rtls" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action quuppa_rtls-d3477e404-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Quuppa_RTLS.html" id="quuppa_rtls-d3477e404-link">Quuppa RTLS</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem" aria-expanded="true"><div data-tocid="quuppa_for_enterprise_user_guide-d3477e427" class="topicref" data-id="quuppa_for_enterprise_user_guide" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action quuppa_for_enterprise_user_guide-d3477e427-link" class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/quuppa_for_enterprise_user_guide.html" id="quuppa_for_enterprise_user_guide-d3477e427-link">Quuppa for Enterprise User Guide</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem"><div data-tocid="set_up_and_deploy_quuppa_enterprise-d3477e450" class="topicref" data-id="set_up_and_deploy_quuppa_enterprise" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/set_up_and_deploy_quuppa_enterprise.html" id="set_up_and_deploy_quuppa_enterprise-d3477e450-link">Set up and deploy Quuppa Enterprise</a></div></div></li><li role="treeitem"><div data-tocid="install_and_power_the_locators-d3477e473" class="topicref" data-id="install_and_power_the_locators" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/install_and_power_the_locators.html" id="install_and_power_the_locators-d3477e473-link">Install and power the Locators</a></div></div></li><li role="treeitem"><div data-tocid="deploy_locators_in_quuppa_site_planner-d3477e496" class="topicref" data-id="deploy_locators_in_quuppa_site_planner" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/deploy_locators_in_quuppa_site_planner.html" id="deploy_locators_in_quuppa_site_planner-d3477e496-link">Deploy Locators in Quuppa Site Planner</a></div></div></li><li role="treeitem"><div data-tocid="configure_the_tags-d3477e519" class="topicref" data-id="configure_the_tags" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/configure_the_tags.html" id="configure_the_tags-d3477e519-link">Configure the tags</a></div></div></li><li role="treeitem"><div data-tocid="finalise_the_deployment-d3477e542" class="topicref" data-id="finalise_the_deployment" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/finalise_the_deployment.html" id="finalise_the_deployment-d3477e542-link">Finalise the deployment</a></div></div></li><li role="treeitem"><div data-tocid="monitor_and_manage_the_system-d3477e565" class="topicref" data-id="monitor_and_manage_the_system" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/monitor_and_manage_the_system.html" id="monitor_and_manage_the_system-d3477e565-link">Monitor and manage the system</a></div></div></li><li role="treeitem" class="active"><div data-tocid="integrate_with_other_systems-d3477e588" class="topicref" data-id="integrate_with_other_systems" data-state="leaf"><span class="wh-expand-btn"></span><div class="title"><a href="../../quuppa_enterprise/topics/integrate_with_other_systems.html" id="integrate_with_other_systems-d3477e588-link">Integrate with other systems</a></div></div></li></ul></li></ul></li><li role="treeitem" aria-expanded="false"><div data-tocid="quuppa_development_kit_quick_start_guide-d3477e613" class="topicref" data-id="quuppa_development_kit_quick_start_guide" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action quuppa_development_kit_quick_start_guide-d3477e613-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Software.html" id="quuppa_development_kit_quick_start_guide-d3477e613-link">Software</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="quuppa_development_kit_quick_start_guide-d3477e5159" class="topicref" data-id="quuppa_development_kit_quick_start_guide" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action quuppa_development_kit_quick_start_guide-d3477e5159-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Hardware.html" id="quuppa_development_kit_quick_start_guide-d3477e5159-link">Hardware</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="installation_resources-d3477e7652" class="topicref" data-id="installation_resources" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action installation_resources-d3477e7652-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/installation_resources.html" id="installation_resources-d3477e7652-link">Installation Resources</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="whitepapers-d3477e7860" class="topicref" data-id="whitepapers" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action whitepapers-d3477e7860-link" class="wh-expand-btn"></span><div class="title"><a href="../../resources/topics/resources.html" id="whitepapers-d3477e7860-link">Other Resources</a></div></div></li><li role="treeitem" aria-expanded="false"><div data-tocid="Translations-d3477e8322" class="topicref" data-id="Translations" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action Translations-d3477e8322-link" class="wh-expand-btn"></span><div class="title"><a href="../../megamap/topics/Translations.html" id="Translations-d3477e8322-link">Translations</a></div></div></li></ul></div>
+		                        
+                            </div>
+                        </nav>
+                    
+                    
+                    <div class="col-xxl-7 col-lg-7 col-md-9 col-sm-12" id="wh_topic_body">
+                        
+                        <div class=" wh_topic_content body "><main role="main"><article class="- topic/topic topic" role="article" aria-labelledby="ariaid-title1">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title1">Integrate with other systems</h1>
+    <div class="- topic/body body">
+        <p class="- topic/p p">Quuppa Enterprise provides APIs and output targets for integrating positioning data and system information with external applications.</p>
+        <p class="- topic/p p">Applications can access the <strong class="+ topic/ph hi-d/b ph b">Enterprise QPE API</strong> to request data and interact with
+            the QPE. <strong class="+ topic/ph hi-d/b ph b">Output targets</strong> send configured data from the QPE to external systems.
+            Detailed data formats and output-target configuration are documented in the <strong class="+ topic/ph hi-d/b ph b">Quuppa
+                Positioning Engine</strong> and <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Planner</strong> manuals.</p>
+        
+        <section class="- topic/section section" id="integrate_with_other_systems__access_the_enterprise_qpe_api" data-ofbid="integrate_with_other_systems__access_the_enterprise_qpe_api"><h2 class="- topic/title title sectiontitle">1 Access the Enterprise QPE API</h2>
+            
+            <p class="- topic/p p">Applications can access the Enterprise QPE API remotely through <strong class="+ topic/ph hi-d/b ph b">Quuppa Site
+                    Manager (QSM)</strong> or directly on-site.</p>
+            <p class="- topic/p p">Remote access through QSM is the standard secure method. QSM acts as an authenticated reverse proxy, allowing an external application to access the API of an Enterprise QPE that is behind the site firewall. API access through QSM requires authentication.</p>
+            <p class="- topic/p p">Direct local API access is intended for on-site integrations that connect directly to the Enterprise QPE. Local API access is disabled by default and does not provide built-in authentication. If you enable local API access, protect it at the network level.</p>
+            <p class="- topic/p p">For an overview of the communication paths, see <a class="- topic/xref xref" href="quuppa_for_enterprise_user_guide.html#quuppa_for_enterprise_user_guide__secure_api_access"><strong class="+ topic/ph hi-d/b ph b">Secure API access</strong></a>.</p>
+        </section>
+        
+        <section class="- topic/section section" id="integrate_with_other_systems__manage_api_tokens_in_quuppa_site_manager" data-ofbid="integrate_with_other_systems__manage_api_tokens_in_quuppa_site_manager"><h2 class="- topic/title title sectiontitle">2 Manage API tokens in Quuppa Site Manager</h2>
+            
+            <p class="- topic/p p">API tokens authenticate applications that access the Enterprise QPE API through
+                    <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong>. You can create and revoke API tokens in
+                QSM.</p>
+            
+            <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">2.1 Create an API token</strong></p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click a Site.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">API tokens</span> tab.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Create API token</span>.</li>
+                <li class="- topic/li li">Enter a name for the token.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Generate</span>.</li>
+                <li class="- topic/li li">Copy and save the API token before you close the panel.</li>
+            </ol>
+            <div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">For security reasons, QSM shows the generated API token only once.</div></div>
+            
+            <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">2.2 Revoke an API token</strong></p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">In the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Active API tokens</span> table, locate the token that you want to revoke.</li>
+                <li class="- topic/li li">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Revoke</span> for the token.</li>
+            </ol>
+        </section>
+        
+        <section class="- topic/section section" id="integrate_with_other_systems__configure_cors_for_browser_applications" data-ofbid="integrate_with_other_systems__configure_cors_for_browser_applications"><h2 class="- topic/title title sectiontitle">3 Configure CORS for browser applications</h2>
+            
+            <p class="- topic/p p">If a web application on another domain accesses the Enterprise QPE API through Quuppa Site Manager (QSM), add the application origin to the allowed CORS origins in QSM. The wildcard <code class="+ topic/ph pr-d/codeph ph codeph">*</code> is not supported because API access requires authentication.</p>
+        </section>
+        
+        <section class="- topic/section section" id="integrate_with_other_systems__view_the_qpe_api_documentation" data-ofbid="integrate_with_other_systems__view_the_qpe_api_documentation"><h2 class="- topic/title title sectiontitle">4 View the QPE API documentation</h2>
+            
+            <p class="- topic/p p">The <span class="+ topic/ph ui-d/uicontrol ph uicontrol">API docs</span> tab provides information about the available QPE API methods and lets you test them for the selected Enterprise QPE.</p>
+            <ol class="- topic/ol ol">
+                <li class="- topic/li li">On the QSM <span class="+ topic/keyword ui-d/wintitle keyword wintitle">Workspaces</span> page, click a Site.</li>
+                <li class="- topic/li li">Open the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">API docs</span> tab.</li>
+                <li class="- topic/li li">Use the API documentation to explore the available methods and test the required configuration.</li>
+            </ol>
+            <p class="- topic/p p">For detailed information about the QPE APIs, see the <a class="- topic/xref xref" href="../../QPE/topics/QPE_API.html"><strong class="+ topic/ph hi-d/b ph b">Quuppa Positioning Engine User
+                        Manual</strong></a>.</p>
+        </section>
+        
+        <section class="- topic/section section" id="integrate_with_other_systems__send_data_to_external_systems" data-ofbid="integrate_with_other_systems__send_data_to_external_systems"><h2 class="- topic/title title sectiontitle">5 Send data to external systems</h2>
+            
+            <p class="- topic/p p">Use <strong class="+ topic/ph hi-d/b ph b">output targets</strong> to send data from the Enterprise QPE to external
+                applications and systems. Unlike API requests, where an application requests data
+                from the QPE, an output target pushes new data to the configured receiver when the
+                specified conditions are met.</p>
+            <p class="- topic/p p">The Enterprise QPE sends output data directly to the configured receiver. The data
+                does not pass through <strong class="+ topic/ph hi-d/b ph b">Quuppa Site Manager (QSM)</strong>.</p>
+            <p class="- topic/p p">The available output target types are:</p>
+            <ul class="- topic/ul ul">
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">MQTT Publisher</strong>: For reliable messaging to an MQTT broker. MQTT supports
+                    encrypted connections and is the recommended protocol for many integration use
+                    cases.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">WebSocket</strong>: For continuous data delivery over a persistent WebSocket
+                    connection.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">UDP</strong>: For high-throughput, low-latency data delivery within the local
+                    network. UDP does not guarantee delivery, and the data stream is not
+                    encrypted.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">HTTP POST</strong>: For event-based or low-frequency integrations with external
+                    APIs, webhooks and similar systems. Do not use HTTP POST for continuous
+                    high-throughput data transmission.</li>
+                <li class="- topic/li li"><strong class="+ topic/ph hi-d/b ph b">File logging</strong>: For writing output data to local storage for later
+                    retrieval or offline analysis.</li>
+            </ul>
+            <p class="- topic/p p">Output targets define what data is sent and when it is collected and sent. They also
+                define the destination and delivery protocol. Configure output targets in <strong class="+ topic/ph hi-d/b ph b">Quuppa
+                    Site Planner (QSP)</strong>. You can also create and change output targets in Quuppa
+                Site Manager (QSM) for a running system.</p>
+            <div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">By default, the QPE reads output targets from the Site Plan. If you create or change an output target in QSM, the QPE stores the change only for the current runtime, and it is lost when the QPE restarts or updates. To keep these changes, set output-target persistence to the QPE with <code class="+ topic/ph pr-d/codeph ph codeph">/v2/persistence/output-targets</code>. The QPE then saves the output targets to local storage. For more information about output-target persistence, see <code class="+ topic/ph pr-d/codeph ph codeph">/v2/persistence/{resource-name}</code> in the QPE API documentation.</div></div>
+            <p class="- topic/p p">For detailed instructions, see:</p>
+            <ul class="- topic/ul ul">
+                <li class="- topic/li li"><a class="- topic/xref xref" href="../../QSP/topics/QSP_udp_logging_api_createoutputtargets.html"><strong class="+ topic/ph hi-d/b ph b">Create Output Targets</strong></a> in the Quuppa Site Planner User
+                    Manual.</li>
+                <li class="- topic/li li"><a class="- topic/xref xref" href="../../megamap/topics/output_target_protocols_usage_and_configuration.html"><strong class="+ topic/ph hi-d/b ph b">Output target protocols usage and configuration</strong></a> for
+                    protocol-specific requirements and selection guidance.</li>
+            </ul>
+        </section>
+    </div>
+</article></main></div>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                    
+                        <nav role="navigation" id="wh_topic_toc" aria-label="On this page" class="col-xxl-2 col-lg-2 d-none d-lg-block navbar d-print-none"> 
+                            <div id="wh_topic_toc_content">
+              	                <button id="wh_close_topic_toc_button" class="close-toc-button d-none" aria-label="Toggle topic table of content" aria-controls="wh_topic_toc" aria-expanded="true">
+		                            <span class="close-toc-icon-container">
+		                                <span class="close-toc-icon"></span>     
+		                            </span>
+		                        </button>
+		                        
+	                            <div class=" wh_topic_toc "><div class="wh_topic_label">On this page</div><ul><li class="section-item"><div class="section-title"><a href="#integrate_with_other_systems__access_the_enterprise_qpe_api" data-tocid="integrate_with_other_systems__access_the_enterprise_qpe_api">1 Access the Enterprise QPE API</a></div></li><li class="section-item"><div class="section-title"><a href="#integrate_with_other_systems__manage_api_tokens_in_quuppa_site_manager" data-tocid="integrate_with_other_systems__manage_api_tokens_in_quuppa_site_manager">2 Manage API tokens in Quuppa Site Manager</a></div></li><li class="section-item"><div class="section-title"><a href="#integrate_with_other_systems__configure_cors_for_browser_applications" data-tocid="integrate_with_other_systems__configure_cors_for_browser_applications">3 Configure CORS for browser applications</a></div></li><li class="section-item"><div class="section-title"><a href="#integrate_with_other_systems__view_the_qpe_api_documentation" data-tocid="integrate_with_other_systems__view_the_qpe_api_documentation">4 View the QPE API documentation</a></div></li><li class="section-item"><div class="section-title"><a href="#integrate_with_other_systems__send_data_to_external_systems" data-tocid="integrate_with_other_systems__send_data_to_external_systems">5 Send data to external systems</a></div></li></ul></div>
+	                        	
+                        	</div>
+                        </nav>
+                    
+                </div>
+            </div>
+            
+            
+            
+        </div> 
+        <footer class="navbar navbar-default wh_footer">
+  <div class=" footer-container mx-auto ">
+    <div class="quuppa-footer">
+    <div style="text-align: center; padding: 0.5em 0;">
+        <div style="color: white; font-size: 0.85em;">
+            © 2020-2026 Quuppa Oy. All Rights Reserved.
+        </div>
+    </div>
+</div>
+  </div><div xmlns="" xmlns:oxyf="http://www.oxygenxml.com/functions" class="generation_time">
+                Generation date: 15.12.2026</div>
+</footer>
+        
+        <button id="go2top" class="d-print-none" title="Go to top">
+            <span class="oxy-icon oxy-icon-up"></span>
+        </button>
+        
+        <div id="modal_img_large" class="modal">
+            <span class="close oxy-icon oxy-icon-remove"></span>
+            <div id="modal_img_container"></div>
+            <div id="caption"></div>
+        </div>
+        
+        
+        
+    </body>
+</html>
